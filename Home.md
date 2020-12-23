@@ -24,7 +24,7 @@ Processing multiple samples with paired FASTQ files is possible. In any case, FA
 
 ![RunningEasyFuse](https://user-images.githubusercontent.com/1645130/103012085-50727f00-453b-11eb-89ec-bcc980450e93.png)
 
-EasyFuse will automatically create a folder structure
+EasyFuse will automatically create a folder structure. The output format is described in [[EasyFuse Output]].
 
 ## Restarting EasyFuse
 
