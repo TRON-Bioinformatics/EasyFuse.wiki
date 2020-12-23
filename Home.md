@@ -14,10 +14,7 @@ Follow this link for instructions on [[Installing EasyFuse]]
 Using paired end FASTQ Files, run EasyFuse in the following way:
 ```bash
 processing.py -i /path/to/directory/of/fastq/files \
-              -o /path/to/output/directory \
-              -c /path/to/config/file \
-              -u USERNAME \
-              -p SLURM-Partition
+              -o /path/to/output/directory
 ```
 
 Processing multiple samples with paired FASTQ files is possible. In any case, FASTQ files need to be
@@ -25,9 +22,7 @@ Processing multiple samples with paired FASTQ files is possible. In any case, FA
 - possess the same base name for each pair
 - possess unique names for each sample
 
-
-![RunningEasyFuse](uploads/9a4bd5eca0887750374c393416d9caf4/RunningEasyFuse.png)
-
+![RunningEasyFuse](https://user-images.githubusercontent.com/1645130/103012085-50727f00-453b-11eb-89ec-bcc980450e93.png)
 
 EasyFuse will automatically create a folder structure
 
