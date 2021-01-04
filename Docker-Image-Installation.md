@@ -2,7 +2,7 @@
 
 The Docker image can be downloaded using the following command with the following credentials:
 
-Link: https://seafile.rlp.net/f/f2801a52021c4b7b9e58/?dl=1
+Link: https://seafile.rlp.net/f/b7dc286a17e047198e7a/?dl=1
 
 Password: kMSfxZmN
 
