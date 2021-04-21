@@ -1,8 +1,9 @@
 ## Downloading the image from dockerhub:
 
 The Docker image can be downloaded using the following command:
-
+```
 docker pull tronbioinformatics/easyfuse:1.3.3
+```
 
 ```
 ## Download references which will then be mounted as volume in your container
