@@ -1,12 +1,14 @@
-## Downloading the image from dockerhub:
+## Downloading the image from dockerhub
 
 The Docker image can be downloaded using the following command:
 ```
 docker pull tronbioinformatics/easyfuse:1.3.3
 ```
 
+## Preparation of references and input FASTQs
+
 ```
-## Download references which will then be mounted as volume in your container
+# Download references which will then be mounted as volume in your container
 wget ftp://h2935314.stratoserver.net/easyfuse_ref.tar.gz -P <path/to/ref>
 
 # Create folder with input fastqs which will be mounted in your container
