@@ -16,6 +16,8 @@ mkdir -p </path/to/data/input_fastqs/>
 ```
 ## Run EasyFuse for your input FASTQs
 
+In the next step the EasyFuse pipeline will run with the mounted references as well as the mounted input FASTQ files.
+
 ```
 docker run \
 --name easyfuse_container \
