@@ -1,77 +1,23 @@
-# Downloading/Extracting the image:
+# Downloading the image from dockerhub:
 
-The Docker image can be downloaded using the following command with the following credentials:
+The Docker image can be downloaded using the following command:
 
-Link: https://seafile.rlp.net/f/b7dc286a17e047198e7a/?dl=1
+docker pull tronbioinformatics/easyfuse:1.3.3
 
-Password: kMSfxZmN
+# Download references which will then be mounted as volume in your container
+wget ftp://h2935314.stratoserver.net/easyfuse_ref.tar.gz -P <path/to/ref>
 
-# Creating the docker image:
+# Create folder with input fastqs which will be mounted in your container
+mkdir -p </path/to/data/input_fastqs/>
 
-```bash
-docker build \
---build-arg http_proxy=http://192.168.171.222:8888/ \
---build-arg https_proxy=http://192.168.171.222:8888/ \
---build-arg ftp_proxy=http://192.168.171.222:8888/ \
---rm \
--t <image_name>:latest \
-.
-```
+# Run EasyFuse for your input FASTQs
 
-Note: Replace the environment variables with your own if necessary.
-
-# Creating a container from the image and start an interactive session
-
-```bash
 docker run \
---env http_proxy=http://192.168.171.222:8888/ \
---env https_proxy=http://192.168.171.222:8888/ \
---env ftp_proxy=http://192.168.171.222:8888/ \
---name <container_name> \
--it <image_name> \
-bash
-```
+--name easyfuse_container \
+-v </path/to/ref>:/ref \
+-v </path/to/data>:/data \
+--rm \
+-it easyfuse:1.3.3 \
+python /code/easyfuse-1.3.3/processing.py -i /data/input_fastqs/ -o /data/results/
 
-# Enter already running container interactively
-
-```bash
-docker exec -it <container_name> bash
-```
-
-Note: Replace the necessary proxy environment variables by your own.
-
-# Generating the references
-
-```bash
-python3 /code/easyfuse-1.3.3/misc/generate_references.py --output /references/
-```
-
-# Running test sample
-
-```bash
-python /code/easyfuse-1.3.3/processing.py --input /code/easyfuse-1.3.3/test_case/*.fastq.gz --output /results/
-```
-
-# Running your samples
-
-```bash
-# from outside the container
-docker cp /path/to/fastqs/ <container_name>:/input_samples/
-# then run pipeline as above
-```
-
-# Extracting the results from your container
-
-```bash
-# from outside the container
-docker cp <container_name>:/path/to/results/ /result_folder/
-```
-
-```bash
-# Upload your container to the CGC Cloud
-docker login cgc-images.sbgenomics.com
-# Enter your login name and authentication token
-docker commit <container_id> cgc-images.sbgenomics.com/patrick_sorn/easyfuse:latest
-docker push cgc-images.sbgenomics.com/patrick_sorn/easyfuse:latest
-```
 
