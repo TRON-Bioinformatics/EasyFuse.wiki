@@ -7,6 +7,9 @@ docker pull tronbioinformatics/easyfuse:1.3.3
 
 ## Preparation of references and input FASTQs
 
+After getting the Docker image from the dockerhub registry, we have to prepare our reference files in order to run the pipeline. 
+This can be done as follows:
+
 ```
 # Download and extract reference archive which will then be mounted as volume in your container
 wget ftp://h2935314.stratoserver.net/easyfuse_ref.tar.gz
