@@ -8,8 +8,9 @@ docker pull tronbioinformatics/easyfuse:1.3.3
 ## Preparation of references and input FASTQs
 
 ```
-# Download references which will then be mounted as volume in your container
-wget ftp://h2935314.stratoserver.net/easyfuse_ref.tar.gz -P <path/to/ref>
+# Download and extract reference archive which will then be mounted as volume in your container
+wget ftp://h2935314.stratoserver.net/easyfuse_ref.tar.gz
+tar xvfz easyfuse_ref.tar.gz
 
 # Create folder with input fastqs which will be mounted in your container
 mkdir -p </path/to/data/input_fastqs/>
@@ -21,7 +22,7 @@ In the next step the EasyFuse pipeline will run with the mounted references as w
 ```
 docker run \
 --name easyfuse_container \
--v </path/to/ref>:/ref \
+-v </path/to/easyfuse_ref>:/ref \
 -v </path/to/data>:/data \
 --rm \
 -it easyfuse:1.3.3 \
