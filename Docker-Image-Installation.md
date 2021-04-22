@@ -13,6 +13,11 @@ This can be done as follows:
 ```
 # Download and extract reference archive which will then be mounted as volume in your container
 wget ftp://h2935314.stratoserver.net/easyfuse_ref.tar.gz
+wget ftp://h2935314.stratoserver.net/easyfuse_ref.tar.gz.md5
+
+# Check MD5 sums for consistency
+md5sum -c easyfuse_ref.tar.gz.md5 easyfuse_ref.tar.gz
+
 tar xvfz easyfuse_ref.tar.gz
 
 # Create folder with input fastqs which will be mounted in your container
