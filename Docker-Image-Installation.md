@@ -2,7 +2,7 @@
 
 The Docker image can be downloaded using the following command:
 ```
-docker pull tronbioinformatics/easyfuse:1.3.3
+docker pull tronbioinformatics/easyfuse:1.3.4
 ```
 
 ## Preparation of references and input FASTQs
@@ -12,8 +12,8 @@ This can be done as follows:
 
 ```
 # Download and extract reference archive which will then be mounted as volume in your container
-wget ftp://h2935314.stratoserver.net/easyfuse_ref_v2.tar.gz
-wget ftp://h2935314.stratoserver.net/easyfuse_ref_v2.tar.gz.md5
+wget ftp://easyfuse.tron-mainz.de/easyfuse_ref_v2.tar.gz
+wget ftp://easyfuse.tron-mainz.de/easyfuse_ref_v2.tar.gz.md5
 
 # Check MD5 sums for consistency
 md5sum -c easyfuse_ref_v2.tar.gz.md5 easyfuse_ref_v2.tar.gz
@@ -33,7 +33,7 @@ docker run \
 -v </path/to/easyfuse_ref>:/ref \
 -v </path/to/data>:/data \
 --rm \
--it easyfuse:1.3.3 \
-python /code/easyfuse-1.3.3/processing.py -i /data/input_fastqs/ -o /data/results/
+-it easyfuse:1.3.4 \
+python /code/easyfuse-1.3.4/processing.py -i /data/input_fastqs/ -o /data/results/
 
 ```
