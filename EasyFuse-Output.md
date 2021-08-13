@@ -60,10 +60,10 @@ EasyFuse creates the file *Sample_Name*_fusRank_1.csv for each batchsample in th
 **tool_count:** Number of tools detecting fusion gene (1-5)  
 **tool_frac:** Fraction of tools out of 5  
 ***category*_bp_best:** Location of breakpoint on context sequence (400 for an 800 bp context sequence)   
-***category*_a_best:**  Fraction of read counts from 100 million reads that map to either context sequence (ft) or wildtype sequence (wt) 400 left of breakpoint  
-***category*_b_best:**  Fraction of read counts from 100 million reads that map to either context sequence (ft) or wildtype sequence (wt) 400 right of breakpoint  
-***category*_junc_best:** Fraction of read counts from 100 million reads that map to sequence and overlap breakpoint by at least 10 bp  
-***category*_span_best:** Fraction of read pairs from 100 million sequenced read pairs, that map to both sides of breakpoint position  
+***category*_a_best:**  Fraction of read counts from 1 million reads that map to either context sequence (ft) or wildtype sequence (wt) 400 left of breakpoint  
+***category*_b_best:**  Fraction of read counts from 1 million reads that map to either context sequence (ft) or wildtype sequence (wt) 400 right of breakpoint  
+***category*_junc_best:** Fraction of read counts from 1 million reads that map to sequence and overlap breakpoint by at least 10 bp  
+***category*_span_best:** Fraction of read pairs from 1 million sequenced read pairs, that map to both sides of breakpoint position  
 ***category*_anch_best:** Maximal read anchor size across all junction reads, where the anchor size for a given read is defined as the minimum distance between read start and breakpoint or read end and the breakpoint.   
 ***category*_bp_cnt_best:** Location of breakpoint on context sequence ( 400 for an 800 bp context sequence)  
 ***category*_a_cnt_best:** Number of reads, that map to either context sequence (ft) or wildtype sequence (wt) 400 left of breakpoint  
