@@ -2,7 +2,7 @@
 
 The Docker image can be downloaded using the following command:
 ```
-docker pull tronbioinformatics/easyfuse:1.3.4
+docker pull tronbioinformatics/easyfuse:latest
 ```
 
 ## Preparation of references and input FASTQs
@@ -33,7 +33,7 @@ docker run \
 -v </path/to/easyfuse_ref>:/ref \
 -v </path/to/data>:/data \
 --rm \
--it easyfuse:1.3.4 \
-python /code/easyfuse-1.3.4/processing.py -i /data/input_fastqs/ -o /data/results/
+-it easyfuse:latest \
+python /code/easyfuse/processing.py -i /data/input_fastqs/ -o /data/results/
 
 ```
