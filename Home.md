@@ -5,10 +5,6 @@ EasyFuse uses five fusion gene detection tools, [STAR-Fusion](https://github.com
 
 A manuscript describing the method and performance evaluations is submitted for peer-review and publication.
 
-# Installing EasyFuse
-
-Follow this link for instructions on [[Installing EasyFuse]]
-
 # Running EasyFuse
 
 Using paired end FASTQ Files, run EasyFuse in the following way:
