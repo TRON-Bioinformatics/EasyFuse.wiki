@@ -6,5 +6,5 @@ EasyFuse is a pipeline to detect fusion transcripts from RNA-seq data with high 
 
 Publication: [Weber D, Ibn-Salem J, Sorn P, et al. Nat Biotechnol. 2022](https://doi.org/10.1038/s41587-022-01247-9)
 
-We recommend using EasyFuse with Docker or Singularity. For further information, including running EasyFuse and an output format description, please see our [https://github.com/TRON-Bioinformatics/EasyFuse/blob/master/README.md](readme).
+We recommend using EasyFuse with Docker or Singularity. For further information, including running EasyFuse and an output format description, please see our [readme](https://github.com/TRON-Bioinformatics/EasyFuse/blob/master/README.md).
 
